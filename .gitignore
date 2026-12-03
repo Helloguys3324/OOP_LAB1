@@ -1,0 +1,8 @@
+*.class
+*.log
+out/
+.idea/
+.vscode/
+cars.txt
+cars.json
+stats.json
